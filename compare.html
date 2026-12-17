@@ -1125,6 +1125,32 @@
   </div>
 </section>
 
+<!-- SIGNUP:START -->
+<style>.sx-cap{background:linear-gradient(135deg,#0a2e1a 0%,#1a4a2e 100%);border-radius:16px;padding:36px 24px;text-align:center;margin:40px auto;max-width:860px}.sx-cap h3{font-size:22px;font-weight:800;color:#fff;margin:0 0 8px}.sx-cap p{font-size:15px;color:rgba(255,255,255,.75);margin:0 0 20px}.sx-cap form{display:flex;gap:10px;max-width:480px;margin:0 auto;flex-wrap:wrap;justify-content:center}.sx-cap input{flex:1;min-width:160px;padding:12px 16px;border-radius:8px;border:2px solid rgba(255,255,255,.2);background:rgba(255,255,255,.1);color:#fff;font-size:15px;font-family:inherit}.sx-cap input::placeholder{color:rgba(255,255,255,.45)}.sx-cap button{background:#F5A623;color:#1E1E2E;border:0;padding:12px 24px;border-radius:8px;font-size:15px;font-weight:700;cursor:pointer;font-family:inherit}.sx-cap .sx-hp{position:absolute;left:-9999px}.sx-cap .sx-ok{color:#00C896;font-weight:600;margin-top:12px;display:none}.sx-cap .sx-err{color:#EF5350;font-weight:600;margin-top:12px;display:none}</style>
+<section class="sx-cap" id="price-alerts">
+  <h3>Get Solar Generator Price-Drop Alerts</h3>
+  <p>Free email when a model we cover goes on sale, plus our Blackout Cheat Sheet. No spam, unsubscribe anytime.</p>
+  <form id="sxForm">
+    <input type="text" name="name" placeholder="First name" autocomplete="given-name">
+    <input type="email" name="email" placeholder="Your email" required autocomplete="email">
+    <input type="text" name="_honey" class="sx-hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <button type="submit">Send Me Alerts</button>
+  </form>
+  <div class="sx-ok" id="sxOk">You're in! Check your inbox for a welcome email.</div>
+  <div class="sx-err" id="sxErr">Something went wrong. Please try again.</div>
+</section>
+<script>
+document.getElementById('sxForm').addEventListener('submit',function(e){e.preventDefault();var f=e.target,b=f.querySelector('button');
+if(f._honey.value){return;}
+b.textContent='Sending...';b.disabled=true;
+fetch('https://formsubmit.co/ajax/biz@sunenergytechnology.net',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},
+body:JSON.stringify({email:f.email.value,name:f.name.value,_subject:'New S.E.T. Solar Subscriber',_template:'table',_captcha:'false',_honey:'',source:location.pathname})})
+.then(function(r){return r.json();}).then(function(d){if(!d.success)throw 0;document.getElementById('sxOk').style.display='block';document.getElementById('sxErr').style.display='none';f.reset();b.textContent='Subscribed!';
+if(window.gtag)gtag('event','sign_up',{method:'set_price_alerts',page:location.pathname});})
+.catch(function(){document.getElementById('sxErr').style.display='block';b.textContent='Send Me Alerts';b.disabled=false;});});
+</script>
+<!-- SIGNUP:END -->
+
 <!-- CTA STRIP -->
 <div class="cta-strip">
   <h2>Still Not Sure Which Generator Is Right for You?</h2>
