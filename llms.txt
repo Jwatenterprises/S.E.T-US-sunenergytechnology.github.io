@@ -28,6 +28,7 @@
 
 ## Blog and guides
 
+- [Turks & Caicos Solar & Backup Power Guide](https://sunenergytechnology.com/turks-and-caicos/): US-spec (120V/60Hz) power stations for Turks and Caicos: hurricane backup sizing, Pelican Energy rates, CORE net-billing, TCI customs (Customs Processing Fee) and lithium shipping, e-bikes and scooters, marine batteries.
 - [EcoFlow TITAN Launch 2026: Early Bird Deal, Specs & Who It’s For](https://sunenergytechnology.com/blog/ecoflow-titan-launch-2026.html): EcoFlow TITAN launched Oct 13, 2026: a 5kWh whole-home battery (7.2kW, expandable to 30kWh) in 3 models. Specs, expected price, the $50 early bird deal (ends Nov 2), and who should buy it.
 - [Solar Generator Gift Guide 2026 — Best Picks for Every Budget](https://sunenergytechnology.com/blog/solar-generator-gift-guide-2026.html): The ultimate solar generator gift guide for 2026. Best picks under $200, $500, $1,000, $2,000, and beyond. 10 top-rated portable power stations from ALLPOWERS, BLUETTI, EcoFlow, Jackery, OSCAL, and Mango Power — with real specs and S.E.T. Power Scores.
 - [OSCAL PowerMax 3600 SE vs BLUETTI AC200L vs EcoFlow DELTA 2 Max — Mid-Range Showdown](https://sunenergytechnology.com/blog/oscal-powermax-3600-vs-bluetti-ac200l-vs-ecoflow-delta-2-max.html): OSCAL PowerMax 3600 SE vs BLUETTI AC200L vs EcoFlow DELTA 2 Max — a spec-by-spec comparison of three mid-range solar generators. Capacity, output, solar charging, weight, price, and which one wins for your use case.
