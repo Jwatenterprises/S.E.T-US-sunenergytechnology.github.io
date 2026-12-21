@@ -362,18 +362,30 @@
 </header>
 
 <!-- ── TCI HUB HERO ── -->
-<section class="article-hero">
-  <div class="breadcrumb">
-    <a href="/">Home</a> &rsaquo; Turks &amp; Caicos
+<section class="tci-hero">
+  <picture>
+    <source type="image/webp" srcset="../images/tci/grace-bay-800.webp 800w, ../images/tci/grace-bay-1600.webp 1600w" sizes="100vw">
+    <img class="tci-hero-bg" src="../images/tci/grace-bay-1600.jpg" alt="Turquoise water and white sand at Grace Bay Beach, Providenciales, Turks and Caicos" width="1600" height="1097" fetchpriority="high">
+  </picture>
+  <div class="tci-hero-shade"></div>
+  <div class="tci-hero-inner">
+    <div class="breadcrumb"><a href="/">Home</a> &rsaquo; Turks &amp; Caicos</div>
+    <span class="tci-badge"><span class="dot"></span>Made for Turks &amp; Caicos</span>
+    <h1>Island Power for<br><span>Turks &amp; Caicos Living</span></h1>
+    <p class="subtitle">Hurricane backup, boat and cay power, and sun-powered gear for homes and villas from Provo to Grand Turk. Same 120V, 60Hz power as the US, so US-spec gear plugs straight in.</p>
+    <div class="tci-hero-ctas">
+      <a href="#backup" class="tci-btn sun">Hurricane backup picks</a>
+      <a href="#bill" class="tci-btn glass">Run the bill calculator</a>
+    </div>
+    <div class="tci-sun-card"><strong>&#9728;&#65039; ~4.7 peak sun hours a day</strong> on Providenciales (about 1,716 kWh per kW of panels a year). Plenty to recharge a power station after the storm passes.</div>
+    <div class="article-meta">
+      <span>By <strong>S.E.T. Editorial Team</strong></span>
+      <span>Updated <strong>December 21, 2026</strong></span>
+      <span>&#128337; <strong>9 min read</strong></span>
+    </div>
   </div>
-  <span class="article-badge">Turks &amp; Caicos Guide &mdash; December 2026</span>
-  <h1>Solar Backup &amp; Solar Gear for<br><span>Turks &amp; Caicos Homes</span></h1>
-  <p class="subtitle">Portable power stations, marine and outer-island power, and everyday solar gear for homes, villas and boats on Providenciales and the other islands. TCI runs on the same 120V, 60Hz power as the US, so US-spec gear plugs straight in.</p>
-  <div class="article-meta">
-    <span>By <strong>S.E.T. Editorial Team</strong></span>
-    <span>Updated <strong>December 21, 2026</strong></span>
-    <span>&#128337; <strong>9 min read</strong></span>
-  </div>
+  <svg class="tci-wave" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0,40 C240,90 480,0 720,35 C960,70 1200,10 1440,45 L1440,90 L0,90 Z" fill="#FBF6EC"/><path d="M0,58 C260,95 520,25 760,55 C1000,85 1220,40 1440,62 L1440,90 L0,90 Z" fill="#FBF6EC" opacity=".6"/></svg>
+  <figcaption class="tci-credit">Grace Bay, Providenciales. Photo: <a href="https://commons.wikimedia.org/wiki/File:Grace_Bay_Beach_Facing_North_With_Clouds_In_the_Distance.jpg" rel="noopener">Coolcaesar</a>, <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener license">CC BY 4.0</a></figcaption>
 </section>
 
 <style>
@@ -398,6 +410,56 @@
 .tci-calc .out strong{color:#fbbf24}
 .tci-calc small{color:#94a3b8}
 .tci-note{border-left:4px solid #f59e0b;background:rgba(245,158,11,0.10);border-radius:0 10px 10px 0;padding:14px 18px;margin:18px 0;font-size:15px;line-height:1.6}
+
+:root{--tci-sea:#0B5E6B;--tci-turq:#14B8C4;--tci-turq-soft:#E3F7F8;--tci-sand:#FBF6EC;--tci-conch:#E86A7F;--tci-conch-soft:#FDE8EC;--tci-sun:#F5A623}
+body{background:var(--tci-sand)}
+.tci-hero{position:relative;min-height:640px;display:flex;align-items:center;justify-content:center;overflow:hidden;color:#fff;text-align:center}
+.tci-hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 60%}
+.tci-hero-shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,40,48,.42) 0%,rgba(6,40,48,.18) 45%,rgba(6,40,48,.55) 100%)}
+.tci-hero-inner{position:relative;z-index:2;max-width:860px;padding:70px 22px 120px}
+.tci-hero .breadcrumb,.tci-hero .breadcrumb a{color:rgba(255,255,255,.85)}
+.tci-hero h1{color:#fff;font-size:clamp(34px,5.4vw,58px);line-height:1.08;margin:14px 0 16px;text-shadow:0 2px 18px rgba(0,0,0,.35)}
+.tci-hero h1 span{color:#7FF0F5}
+.tci-hero .subtitle{color:#F1FAFB;font-size:18px;line-height:1.6;max-width:700px;margin:0 auto 22px;text-shadow:0 1px 8px rgba(0,0,0,.35)}
+.tci-badge{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.4);backdrop-filter:blur(6px);padding:7px 16px;border-radius:999px;font-weight:700;font-size:14px;letter-spacing:.02em}
+.tci-badge .dot{width:10px;height:10px;border-radius:50%;background:linear-gradient(135deg,#14B8C4,#F5A623)}
+.tci-hero-ctas{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-bottom:22px}
+.tci-btn{padding:13px 22px;border-radius:999px;font-weight:800;text-decoration:none;font-size:15px}
+.tci-btn.sun{background:var(--tci-sun);color:#1b1300}
+.tci-btn.glass{background:rgba(255,255,255,.15);color:#fff;border:1px solid rgba(255,255,255,.55);backdrop-filter:blur(6px)}
+.tci-sun-card{display:inline-block;background:rgba(255,255,255,.92);color:#0f2f36;border-radius:14px;padding:12px 18px;font-size:15px;max-width:560px;line-height:1.5;margin-bottom:18px;box-shadow:0 8px 30px rgba(0,0,0,.18)}
+.tci-hero .article-meta,.tci-hero .article-meta strong{color:rgba(255,255,255,.9)}
+.tci-wave{position:absolute;left:0;bottom:-1px;width:100%;height:90px;z-index:2}
+.tci-credit{position:absolute;right:12px;bottom:8px;z-index:3;font-size:11px;color:#46564F}
+.tci-credit a{color:#46564F}
+.tci-islands{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px;max-width:900px;margin:0 auto 34px;padding:0 20px}
+.tci-island{background:#fff;border-radius:16px;padding:18px;text-decoration:none;color:#0f2f36;border-top:5px solid var(--tci-turq);box-shadow:0 6px 22px rgba(11,94,107,.08);transition:transform .15s}
+.tci-island:hover{transform:translateY(-3px)}
+.tci-island .ic{font-size:30px;display:block}
+.tci-island b{display:block;font-size:16px;margin:6px 0 2px}
+.tci-island small{color:#5b6f73;font-size:13px;line-height:1.4;display:block}
+.tci-island.conch{border-top-color:var(--tci-conch)}.tci-island.sun{border-top-color:var(--tci-sun)}.tci-island.sea{border-top-color:var(--tci-sea)}
+.article-wrapper h2{color:var(--tci-sea);position:relative;padding-bottom:14px}
+.article-wrapper h2::after{content:"";position:absolute;left:0;bottom:0;width:86px;height:10px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 86 10'%3E%3Cpath d='M0 5 Q10.75 0 21.5 5 T43 5 T64.5 5 T86 5' fill='none' stroke='%2314B8C4' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat}
+.tci-fact{background:#fff;border:none;border-left:5px solid var(--tci-turq);box-shadow:0 4px 16px rgba(11,94,107,.07)}
+.tci-fact .v{color:var(--tci-sea)}
+.tci-tile{border:none;box-shadow:0 6px 22px rgba(11,94,107,.09);border-radius:18px}
+.tci-tile img{background:linear-gradient(180deg,#fff 0%,var(--tci-turq-soft) 100%)}
+.tci-tile .tag{color:var(--tci-conch);background:var(--tci-conch-soft);align-self:flex-start;padding:3px 10px;border-radius:999px}
+.tci-tile a.go{color:var(--tci-sea)}
+.tci-calc{background:linear-gradient(135deg,#0B5E6B 0%,#0E7C86 60%,#14B8C4 140%);box-shadow:0 10px 34px rgba(11,94,107,.25)}
+.tci-calc input,.tci-calc select{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.35)}
+.tci-calc select option{color:#0f2f36}
+.tci-calc .out strong{color:#FFD37A}
+.tci-band{position:relative;width:100vw;margin:40px 0 30px calc(50% - 50vw);min-height:320px;display:flex;align-items:flex-end;overflow:hidden}
+.tci-band img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.tci-band .txt{position:relative;z-index:2;width:100%;padding:60px 24px 28px;background:linear-gradient(180deg,transparent,rgba(6,40,48,.82));color:#fff;text-align:center}
+.tci-band .txt b{font-size:clamp(22px,3vw,30px);display:block;margin-bottom:6px}
+.tci-band .txt span{font-size:16px;color:#E6F7F8}
+.tci-band .credit{position:absolute;right:10px;top:8px;z-index:3;font-size:11px;color:#fff;text-shadow:0 1px 4px rgba(0,0,0,.6)}
+.tci-band .credit a{color:#fff}
+.faq-item{background:#fff;border-radius:12px}
+@media (max-width:640px){.tci-hero{min-height:560px}.tci-hero-inner{padding:48px 18px 110px}.tci-credit{font-size:10px}}
 </style>
 
 <div class="aeo-answer-block" data-speakable="true">
@@ -405,6 +467,14 @@
 </div>
 
 <!-- ── ARTICLE BODY ── -->
+
+<div class="tci-islands">
+  <a class="tci-island" href="#backup"><span class="ic">&#127744;</span><b>Hurricane prep</b><small>Quiet indoor backup for storm season</small></a>
+  <a class="tci-island conch" href="#marine"><span class="ic">&#9973;</span><b>Boats &amp; cays</b><small>12V power for the dock and outer islands</small></a>
+  <a class="tci-island sun" href="#lifestyle"><span class="ic">&#127965;&#65039;</span><b>Beach life</b><small>Solar lights, chargers and speakers</small></a>
+  <a class="tci-island sea" href="#shipping"><span class="ic">&#128230;</span><b>Getting it here</b><small>Forwarders, lithium rules, customs</small></a>
+</div>
+
 <div class="article-wrapper">
 
   <h2>Turks &amp; Caicos Power at a Glance</h2>
@@ -442,6 +512,12 @@
     <div class="out" id="tciOut"></div>
   </div>
 
+  <div class="tci-band">
+    <picture><source type="image/webp" srcset="../images/tci/grace-bay-villas-800.webp 800w, ../images/tci/grace-bay-villas-1600.webp 1600w" sizes="100vw"><img src="../images/tci/grace-bay-villas-800.jpg" alt="Beachfront villas and resorts along Grace Bay, Providenciales" loading="lazy"></picture>
+    <div class="txt"><b>Keep the villa running when the storm hits</b><span>Fridge, Wi-Fi, lights and fans, with no fuel and no fumes.</span></div>
+    <span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Grace_Bay_-_panoramio_(1).jpg" rel="noopener">Csouthard</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="noopener license">CC BY-SA 3.0</a></span>
+  </div>
+
   <h2 id="backup">Hurricane Backup: Power Stations by Need</h2>
   <p>Atlantic hurricane season runs June 1 to November 30. Storms like 2017&rsquo;s Hurricane Irma showed how long island outages can last. A power station runs silently indoors with no fuel and no fumes, then recharges from solar panels once the skies clear. All four picks below are US-spec 120V units. Specs are from each maker&rsquo;s US product page; check the live price and the ship date before you order.</p>
 
@@ -474,7 +550,7 @@
       </div>
     </div>
     <div class="tci-tile">
-      <img src="../images/mango-power/mango-power-e-main.jpg" alt="Mango Power E home backup power station" loading="lazy" />
+      <img src="../images/products/mango-power-e.webp" alt="Mango Power E home backup power station" loading="lazy" />
       <div class="b">
         <span class="tag">Bigger villas</span>
         <h3>Mango Power E</h3>
