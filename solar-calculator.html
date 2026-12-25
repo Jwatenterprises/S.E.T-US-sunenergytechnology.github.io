@@ -951,7 +951,7 @@ function calculate() {
   const battNeeded = Math.round(daily * 1.2);
 
   // Cost calculations
-  const gridRate        = 0.14;
+  const gridRate        = 0.18; // rough 2026 US average home rate (our estimate); check your bill
   const monthlyGridCost = monthly * gridRate;
   const annualGridCost  = monthlyGridCost * 12;
   const tenYearCost     = annualGridCost * 10;
@@ -1014,11 +1014,15 @@ function calculate() {
   recArea.insertAdjacentHTML('beforeend', '<p style="font-size:0.75rem;color:var(--gray);margin-top:8px;">S.E.T. earns a commission on some links, at no extra cost to you. Specs from each manufacturer&rsquo;s US page. <a href="/how-we-score.html">How we pick</a>.</p>');
 
   // Render savings breakdown
-  const payback = (recommended.price / monthlyGridCost).toFixed(1);
+  const panelCost   = panelsNeeded * 100;            // ~US$100 per 100W panel (our estimate)
+  const systemCost  = recommended.price + panelCost;
+  const paybackYrs  = annualGridCost > 0 ? systemCost / annualGridCost : Infinity;
+  const paybackTxt  = paybackYrs > 10 ? 'more than 10 years' : paybackYrs.toFixed(1) + ' years';
+  const netTen      = tenYearCost - systemCost;
   document.getElementById('savingsBreakdown').innerHTML = `
     <h4>10-Year Savings Breakdown</h4>
     <div class="breakdown-row">
-      <span>Monthly grid cost (current)</span>
+      <span>Grid cost of these loads (about 18&cent;/kWh)</span>
       <span class="val">$${monthlyGridCost.toFixed(2)}/mo</span>
     </div>
     <div class="breakdown-row">
@@ -1030,8 +1034,12 @@ function calculate() {
       <span class="val">$${recommended.price.toLocaleString()}</span>
     </div>
     <div class="breakdown-row">
-      <span>Est. payback if solar covers these loads (panels extra)</span>
-      <span class="val">${payback} months</span>
+      <span>About ${panelsNeeded}&times; 100W panels (~$100 each, our estimate)</span>
+      <span class="val">$${panelCost.toLocaleString()}</span>
+    </div>
+    <div class="breakdown-row">
+      <span>Est. payback if solar runs these loads every day</span>
+      <span class="val">${paybackTxt}</span>
     </div>
     <div class="breakdown-row">
       <span>10-year grid cost avoided</span>
@@ -1039,8 +1047,9 @@ function calculate() {
     </div>
     <div class="breakdown-row">
       <span>Net 10-year savings</span>
-      <span class="val">$${(tenYearCost - recommended.price).toFixed(0)}</span>
+      <span class="val">${netTen >= 0 ? '$' + netTen.toFixed(0) : 'none (costs $' + Math.abs(netTen).toFixed(0) + ' more)'}</span>
     </div>
+    <p style="font-size:0.78rem;color:var(--gray);margin:10px 0 0;line-height:1.5;">Savings only count when the sun recharges the station every day and you actually run these loads from it. Charging from the wall saves nothing, unless your utility has time-of-use rates and you charge off-peak. More panels and add-on batteries raise the savings, up to the station&rsquo;s maximum solar input. For central AC or the whole house, compare <a href="/home-batteries.html">home batteries</a> and rooftop solar. Our estimates, not a quote.</p>
   `;
 
   goStep(3);
